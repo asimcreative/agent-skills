@@ -1,0 +1,1270 @@
+{
+  "name": "asimcreative",
+  "description": "Free agent skill collections by Muhammad Asim Saleem in one place: 45 plugins with 929 skills. Add it once, then install any collection by name.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "answer-engine-skills",
+      "displayName": "Answer Engine Skills",
+      "description": "Answer engine optimization (AEO) and getting your site cited in AI search, with answer-first pages, FAQ schema, JSON-LD, llms.txt and AI crawler rules. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/answer-engine-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/answer-engine-skills/",
+      "repository": "https://github.com/asimcreative/answer-engine-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "answer-engine-optimization",
+        "aeo",
+        "generative-engine-optimization"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "bookkeeping-skills",
+      "displayName": "Bookkeeping Skills",
+      "description": "Small business bookkeeping, bank reconciliation, journal entries and a month-end close your accountant can trust. 20 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/bookkeeping-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/bookkeeping-skills/",
+      "repository": "https://github.com/asimcreative/bookkeeping-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "bookkeeping",
+        "accounting",
+        "bank-reconciliation"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 20
+      }
+    },
+    {
+      "name": "brand-strategy-skills",
+      "displayName": "Brand Strategy Skills",
+      "description": "Brand strategy, from positioning and buyer personas to brand voice, business naming, taglines and a brand guide. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/brand-strategy-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/brand-strategy-skills/",
+      "repository": "https://github.com/asimcreative/brand-strategy-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "branding",
+        "brand-strategy",
+        "brand-positioning"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "cold-outreach-skills",
+      "displayName": "Cold Outreach Skills",
+      "description": "Cold email and B2B outreach that is relevant, short, honest, lands in the inbox and stays within anti-spam law. 15 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/cold-outreach-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/cold-outreach-skills/",
+      "repository": "https://github.com/asimcreative/cold-outreach-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "cold-email",
+        "cold-outreach",
+        "email-outreach"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 15
+      }
+    },
+    {
+      "name": "content-marketing-skills",
+      "displayName": "Content Marketing Skills",
+      "description": "Content marketing: a content strategy, topic clusters, content briefs, an editorial calendar the team can keep and an honest read on content ROI. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/content-marketing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/content-marketing-skills/",
+      "repository": "https://github.com/asimcreative/content-marketing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "content-marketing",
+        "content-strategy",
+        "content-calendar"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
+      "name": "copywriting-skills",
+      "displayName": "Copywriting Skills",
+      "description": "Copywriting: landing pages, headlines, calls to action, product descriptions and clear, honest marketing copy. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/copywriting-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/copywriting-skills/",
+      "repository": "https://github.com/asimcreative/copywriting-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "copywriting",
+        "content-writing",
+        "landing-page"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "crm-skills",
+      "displayName": "CRM Skills",
+      "description": "Setting up and running a CRM in a small sales team: pipeline stages, clean contact data, lead routing, forecasts and sales reports. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/crm-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/crm-skills/",
+      "repository": "https://github.com/asimcreative/crm-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "crm",
+        "sales-pipeline",
+        "sales-operations"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "crypto-research-skills",
+      "displayName": "Crypto Research Skills",
+      "description": "Crypto research and token due diligence: checking a coin's contract, liquidity, holders, tokenomics and scam risk before you buy. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/crypto-research-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/crypto-research-skills/",
+      "repository": "https://github.com/asimcreative/crypto-research-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "crypto",
+        "cryptocurrency",
+        "crypto-research"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "customer-success-skills",
+      "displayName": "Customer Success Skills",
+      "description": "Customer success managers: onboarding plans, health scores, QBRs, renewals, churn analysis and NRR. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/customer-success-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/customer-success-skills/",
+      "repository": "https://github.com/asimcreative/customer-success-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "customer-success",
+        "customer-success-manager",
+        "customer-onboarding"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "data-analysis-skills",
+      "displayName": "Data Analysis Skills",
+      "description": "Data analysis: clean messy data, explore it (EDA), pick the right statistical test, read A/B tests and write honest reports. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/data-analysis-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/data-analysis-skills/",
+      "repository": "https://github.com/asimcreative/data-analysis-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "data-analysis",
+        "data-science",
+        "statistics"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "email-marketing-skills",
+      "displayName": "Email Marketing Skills",
+      "description": "Email marketing: growing a list people asked to join, reaching the inbox, writing welcome, launch and cart emails, and reading campaign results. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/email-marketing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/email-marketing-skills/",
+      "repository": "https://github.com/asimcreative/email-marketing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "email-marketing",
+        "email",
+        "newsletter"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "financial-modeling-skills",
+      "displayName": "Financial Modeling Skills",
+      "description": "Financial modeling in Excel or Google Sheets: three-statement models, DCF valuation, 13-week cash flow and model review. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/financial-modeling-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/financial-modeling-skills/",
+      "repository": "https://github.com/asimcreative/financial-modeling-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "financial-modeling",
+        "financial-model",
+        "three-statement-model"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
+      "name": "forex-trading-skills",
+      "displayName": "Forex Trading Skills",
+      "description": "Forex trading: pip value, lot size and margin calculators, session times, spreads, swap, news risk and a written trading plan. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/forex-trading-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/forex-trading-skills/",
+      "repository": "https://github.com/asimcreative/forex-trading-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "forex",
+        "forex-trading",
+        "fx"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "freelancing-skills",
+      "displayName": "Freelancing Skills",
+      "description": "Freelancers who want winning proposals, a fair hourly rate, clear quotes and scope, safer contracts and invoices that get paid. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/freelancing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/freelancing-skills/",
+      "repository": "https://github.com/asimcreative/freelancing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "freelancing",
+        "freelancer",
+        "freelance"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
+      }
+    },
+    {
+      "name": "influencer-marketing-skills",
+      "displayName": "Influencer Marketing Skills",
+      "description": "Influencer marketing: finding and vetting creators, fake follower checks, outreach, rates, briefs, contracts, #ad disclosure and campaign ROI. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/influencer-marketing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/influencer-marketing-skills/",
+      "repository": "https://github.com/asimcreative/influencer-marketing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "influencer-marketing",
+        "influencer",
+        "creator-marketing"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "invoicing-skills",
+      "displayName": "Invoicing Skills",
+      "description": "Writing invoices, chasing late payments and managing accounts receivable as a freelancer or small business. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/invoicing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/invoicing-skills/",
+      "repository": "https://github.com/asimcreative/invoicing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "invoicing",
+        "invoice",
+        "invoice-template"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "local-seo-skills",
+      "displayName": "Local SEO Skills",
+      "description": "Local SEO: setting up a Google Business Profile, ranking in the map pack, getting reviews and writing city pages. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/local-seo-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/local-seo-skills/",
+      "repository": "https://github.com/asimcreative/local-seo-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "local-seo",
+        "seo",
+        "google-business-profile"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "marketing-analytics-skills",
+      "displayName": "Marketing Analytics Skills",
+      "description": "Marketing analytics, from UTM links and tracking plans to attribution, A/B tests and dashboards people read. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/marketing-analytics-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/marketing-analytics-skills/",
+      "repository": "https://github.com/asimcreative/marketing-analytics-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "marketing-analytics",
+        "web-analytics",
+        "google-analytics"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "options-learning-skills",
+      "displayName": "Options Learning Skills",
+      "description": "Learning options trading from zero: calls and puts, the options chain, payoff diagrams, the Greeks, assignment and the real risks of selling. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/options-learning-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/options-learning-skills/",
+      "repository": "https://github.com/asimcreative/options-learning-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "options",
+        "options-trading",
+        "options-education"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
+      }
+    },
+    {
+      "name": "paid-ads-skills",
+      "displayName": "Paid Ads Skills",
+      "description": "Running PPC and paid social ads, from Google Ads keywords and ad copy to Meta ads targeting, conversion tracking, budgets and weekly optimisation. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/paid-ads-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/paid-ads-skills/",
+      "repository": "https://github.com/asimcreative/paid-ads-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "ppc",
+        "google-ads",
+        "paid-ads"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
+      }
+    },
+    {
+      "name": "personal-finance-skills",
+      "displayName": "Personal Finance Skills",
+      "description": "Personal finance at home: a monthly budget, a debt payoff plan, an emergency fund, savings goals and net worth. 15 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/personal-finance-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/personal-finance-skills/",
+      "repository": "https://github.com/asimcreative/personal-finance-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "personal-finance",
+        "budgeting",
+        "budget-planner"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 15
+      }
+    },
+    {
+      "name": "product-launch-skills",
+      "displayName": "Product Launch Skills",
+      "description": "A product launch, from the launch plan, waitlist and go/no-go checklist to launch day and the post-launch review. 20 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/product-launch-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/product-launch-skills/",
+      "repository": "https://github.com/asimcreative/product-launch-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "product-launch",
+        "go-to-market",
+        "gtm"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 20
+      }
+    },
+    {
+      "name": "sales-skills",
+      "displayName": "Sales Skills",
+      "description": "B2b sellers who want sharper discovery calls, honest deal qualification, focused demos, calm objection handling and follow-up emails that get a reply. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/sales-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/sales-skills/",
+      "repository": "https://github.com/asimcreative/sales-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "sales",
+        "b2b-sales",
+        "sales-enablement"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "seo-skills",
+      "displayName": "SEO Skills",
+      "description": "Keyword research, on-page SEO audits, content briefs, internal linking, indexing fixes and Google Search Console. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/seo-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/seo-skills/",
+      "repository": "https://github.com/asimcreative/seo-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "seo",
+        "seo-audit",
+        "keyword-research"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
+      "name": "social-media-skills",
+      "displayName": "Social Media Skills",
+      "description": "Social media marketing, with a content calendar, captions, hooks, hashtags, comment replies and monthly reports for small teams and creators. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/social-media-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/social-media-skills/",
+      "repository": "https://github.com/asimcreative/social-media-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "social-media",
+        "social-media-marketing",
+        "content-calendar"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
+      "name": "startup-finance-skills",
+      "displayName": "Startup Finance Skills",
+      "description": "Founders who need runway, burn rate, cash flow forecasts, unit economics, cap tables, SAFEs and term sheets. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/startup-finance-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/startup-finance-skills/",
+      "repository": "https://github.com/asimcreative/startup-finance-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "startup",
+        "startup-finance",
+        "founders"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "stock-research-skills",
+      "displayName": "Stock Research Skills",
+      "description": "Fundamental analysis of stocks: reading annual reports and 10-Ks, financial ratios, cash flow, earnings calls, DCF and valuation multiples. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/stock-research-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/stock-research-skills/",
+      "repository": "https://github.com/asimcreative/stock-research-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "stock-research",
+        "stock-analysis",
+        "fundamental-analysis"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "trading-skills",
+      "displayName": "Trading Skills",
+      "description": "Trading: position sizing, risk management, stop losses, backtesting and a trading journal. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/trading-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/trading-skills/",
+      "repository": "https://github.com/asimcreative/trading-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "trading",
+        "risk-management",
+        "position-sizing"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "urdu-content-skills",
+      "displayName": "Urdu Content Skills",
+      "description": "Writing Urdu content, English to Urdu translation, Roman Urdu spelling and Urdu proofreading. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/urdu-content-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/urdu-content-skills/",
+      "repository": "https://github.com/asimcreative/urdu-content-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "urdu",
+        "roman-urdu",
+        "urdu-language"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
+      "name": "video-marketing-skills",
+      "displayName": "Video Marketing Skills",
+      "description": "Short-form video marketing: hooks, scripts, storyboards, subtitles, captions, thumbnails and posting plans for Reels, TikTok and YouTube Shorts. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/video-marketing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/video-marketing-skills/",
+      "repository": "https://github.com/asimcreative/video-marketing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "video-marketing",
+        "short-form-video",
+        "video-script"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "laravel",
+      "displayName": "Web dev: Laravel",
+      "description": "Build, review, speed up and ship Laravel 12 and 13 applications. 55 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/laravel"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/laravel/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 55
+      }
+    },
+    {
+      "name": "php",
+      "displayName": "Web dev: PHP",
+      "description": "Modern, safe and testable PHP 8 code. 25 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/php"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/php/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 25
+      }
+    },
+    {
+      "name": "database",
+      "displayName": "Web dev: Database",
+      "description": "MySQL and SQL design, speed and recovery. 25 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/database"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/database/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 25
+      }
+    },
+    {
+      "name": "wordpress",
+      "displayName": "Web dev: WordPress",
+      "description": "Themes, plugins, blocks, speed and repair. 35 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/wordpress"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/wordpress/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 35
+      }
+    },
+    {
+      "name": "woocommerce",
+      "displayName": "Web dev: WooCommerce",
+      "description": "Stores, checkout, orders and extensions. 25 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/woocommerce"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/woocommerce/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 25
+      }
+    },
+    {
+      "name": "shopify",
+      "displayName": "Web dev: Shopify",
+      "description": "Themes, Liquid, apps and store operations. 35 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/shopify"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/shopify/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 35
+      }
+    },
+    {
+      "name": "css-ui",
+      "displayName": "Web dev: HTML, CSS and UI",
+      "description": "Layout, components, accessibility and design polish. 30 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/css-ui"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/css-ui/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 30
+      }
+    },
+    {
+      "name": "javascript",
+      "displayName": "Web dev: JavaScript, React and Next.js",
+      "description": "Browser and Node code that holds up. 30 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/javascript"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/javascript/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 30
+      }
+    },
+    {
+      "name": "api",
+      "displayName": "Web dev: APIs and integrations",
+      "description": "Design APIs and connect to outside services. 20 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/api"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/api/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 20
+      }
+    },
+    {
+      "name": "security",
+      "displayName": "Web dev: Security",
+      "description": "Defensive review and hardening of your own applications. 20 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/security"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/security/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 20
+      }
+    },
+    {
+      "name": "devops",
+      "displayName": "Web dev: Servers and deployment",
+      "description": "cPanel, Linux, Nginx, Docker, Git and CI. 35 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/devops"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/devops/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 35
+      }
+    },
+    {
+      "name": "seo-performance",
+      "displayName": "Web dev: SEO and performance",
+      "description": "Technical SEO, Core Web Vitals and measurement. 25 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/seo-performance"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/seo-performance/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 25
+      }
+    },
+    {
+      "name": "quality",
+      "displayName": "Web dev: Testing and code quality",
+      "description": "Debugging, tests, review and documentation. 15 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/quality"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/quality/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 15
+      }
+    },
+    {
+      "name": "pakistan",
+      "displayName": "Web dev: Pakistan and Urdu",
+      "description": "Local payments, formats, language and delivery. 20 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/pakistan"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/pakistan/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 20
+      }
+    },
+    {
+      "name": "freelance",
+      "displayName": "Web dev: Freelance and client work",
+      "description": "Scope, price, communicate and deliver. 15 skills.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/asimcreative/web-dev-skills.git",
+        "path": "plugins/freelance"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/web-dev-skills/freelance/",
+      "repository": "https://github.com/asimcreative/web-dev-skills",
+      "license": "MIT",
+      "category": "development",
+      "metadata": {
+        "group": "web-dev",
+        "skills": 15
+      }
+    }
+  ]
+}
