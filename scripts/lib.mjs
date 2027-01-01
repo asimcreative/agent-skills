@@ -118,6 +118,10 @@ ${g.items.map((p) => `| [${p.name}](${p.repository}${g.id === 'web-dev' ? `/tree
 
 **[Browse the collections on the website](${site})**
 
+[![Watch the demo video](docs/poster.png)](${site}docs/demo.mp4)
+
+**[Watch the demo video](${site}docs/demo.mp4)** (47 seconds, no sound, with subtitles)
+
 ## Install
 
 In Claude Code, add the marketplace once:

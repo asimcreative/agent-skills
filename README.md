@@ -6,6 +6,10 @@
 
 **[Browse the collections on the website](https://asimcreative.github.io/agent-skills/)**
 
+[![Watch the demo video](docs/poster.png)](https://asimcreative.github.io/agent-skills/docs/demo.mp4)
+
+**[Watch the demo video](https://asimcreative.github.io/agent-skills/docs/demo.mp4)** (47 seconds, no sound, with subtitles)
+
 ## Install
 
 In Claude Code, add the marketplace once:
