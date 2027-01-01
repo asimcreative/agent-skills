@@ -10,6 +10,8 @@
 
 **[Watch the demo video](https://asimcreative.github.io/agent-skills/docs/demo.mp4)** (47 seconds, no sound, with subtitles)
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 ## Install
 
 In Claude Code, add the marketplace once:

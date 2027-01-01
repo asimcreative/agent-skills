@@ -122,6 +122,8 @@ ${g.items.map((p) => `| [${p.name}](${p.repository}${g.id === 'web-dev' ? `/tree
 
 **[Watch the demo video](${site}docs/demo.mp4)** (47 seconds, no sound, with subtitles)
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 ## Install
 
 In Claude Code, add the marketplace once:
