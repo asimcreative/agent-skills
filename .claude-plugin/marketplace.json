@@ -1,6 +1,6 @@
 {
   "name": "asimcreative",
-  "description": "Free agent skill collections by Muhammad Asim Saleem in one place: 55 plugins with 1106 skills. Add it once, then install any collection by name.",
+  "description": "Free agent skill collections by Muhammad Asim Saleem in one place: 75 plugins with 1475 skills. Add it once, then install any collection by name.",
   "owner": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -35,6 +35,37 @@
       "metadata": {
         "group": "collection",
         "skills": 18
+      }
+    },
+    {
+      "name": "blog-writing-skills",
+      "displayName": "Blog Writing Skills",
+      "description": "Writing blog posts: finding the angle, outlining, drafting, editing, fact-checking and refreshing old posts. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/blog-writing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/blog-writing-skills/",
+      "repository": "https://github.com/asimcreative/blog-writing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "blogging",
+        "blog-writing",
+        "blog-post"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
       }
     },
     {
@@ -190,6 +221,37 @@
       "metadata": {
         "group": "collection",
         "skills": 16
+      }
+    },
+    {
+      "name": "contract-review-skills",
+      "displayName": "Contract Review Skills",
+      "description": "Reviewing a contract before you sign: a checklist, risky clause checks and sharp questions for a lawyer. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/contract-review-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/contract-review-skills/",
+      "repository": "https://github.com/asimcreative/contract-review-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "contract-review",
+        "contracts",
+        "contract-analysis"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
       }
     },
     {
@@ -379,6 +441,68 @@
       }
     },
     {
+      "name": "dropshipping-skills",
+      "displayName": "Dropshipping Skills",
+      "description": "Dropshipping stores, from product research and supplier vetting to landed cost, break-even ROAS, delivery times, returns and chargebacks. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/dropshipping-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/dropshipping-skills/",
+      "repository": "https://github.com/asimcreative/dropshipping-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "dropshipping",
+        "ecommerce",
+        "e-commerce"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "ecommerce-skills",
+      "displayName": "Ecommerce Skills",
+      "description": "Running an online store: product pages, checkout, shipping rates, returns, discounts, order problems and weekly sales reports. 20 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/ecommerce-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/ecommerce-skills/",
+      "repository": "https://github.com/asimcreative/ecommerce-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "ecommerce",
+        "online-store",
+        "ecommerce-tools"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 20
+      }
+    },
+    {
       "name": "email-marketing-skills",
       "displayName": "Email Marketing Skills",
       "description": "Email marketing: growing a list people asked to join, reaching the inbox, writing welcome, launch and cart emails, and reading campaign results. 17 skills.",
@@ -402,6 +526,37 @@
         "email-marketing",
         "email",
         "newsletter"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "event-planning-skills",
+      "displayName": "Event Planning Skills",
+      "description": "Event planning: an event brief, a budget with cost per head, venue contract checks, RSVP tracking, a run sheet and a post-event report. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/event-planning-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/event-planning-skills/",
+      "repository": "https://github.com/asimcreative/event-planning-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "event-planning",
+        "event-management",
+        "event-planner"
       ],
       "category": "productivity",
       "metadata": {
@@ -565,6 +720,68 @@
       }
     },
     {
+      "name": "interview-prep-skills",
+      "displayName": "Interview Prep Skills",
+      "description": "Job interview prep: STAR method answers, tell me about yourself, mock interviews, case practice, salary questions and thank-you emails. 20 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/interview-prep-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/interview-prep-skills/",
+      "repository": "https://github.com/asimcreative/interview-prep-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "interview-prep",
+        "interview-preparation",
+        "job-interview"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 20
+      }
+    },
+    {
+      "name": "inventory-skills",
+      "displayName": "Inventory Skills",
+      "description": "Inventory management and stock control: SKU codes, stock counts, reorder points, safety stock and dead stock for small businesses and warehouses. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/inventory-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/inventory-skills/",
+      "repository": "https://github.com/asimcreative/inventory-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "inventory",
+        "inventory-management",
+        "stock-control"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
+      }
+    },
+    {
       "name": "invoicing-skills",
       "displayName": "Invoicing Skills",
       "description": "Writing invoices, chasing late payments and managing accounts receivable as a freelancer or small business. 18 skills.",
@@ -593,6 +810,37 @@
       "metadata": {
         "group": "collection",
         "skills": 18
+      }
+    },
+    {
+      "name": "job-search-skills",
+      "displayName": "Job Search Skills",
+      "description": "Job seekers: resume writing and tailoring, ATS checks, cover letters, a job application tracker, salary negotiation and comparing job offers. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/job-search-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/job-search-skills/",
+      "repository": "https://github.com/asimcreative/job-search-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "job-search",
+        "resume",
+        "cv"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
       }
     },
     {
@@ -658,6 +906,37 @@
       }
     },
     {
+      "name": "marketplace-seller-skills",
+      "displayName": "Marketplace Seller Skills",
+      "description": "Online marketplace sellers on Amazon, eBay, Etsy, Walmart and similar sites: account health, suspension appeals, profit per unit, repricing, reviews, ads and restocking. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/marketplace-seller-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/marketplace-seller-skills/",
+      "repository": "https://github.com/asimcreative/marketplace-seller-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "ecommerce",
+        "marketplace-seller",
+        "amazon-seller"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
+      }
+    },
+    {
       "name": "meeting-skills",
       "displayName": "Meeting Skills",
       "description": "Running better meetings, from the agenda and facilitation to minutes, decisions and action items. 17 skills.",
@@ -686,6 +965,37 @@
       "metadata": {
         "group": "collection",
         "skills": 17
+      }
+    },
+    {
+      "name": "nonprofit-skills",
+      "displayName": "Nonprofit Skills",
+      "description": "Nonprofits and charities: grant writing, fundraising appeals, donor thank-yous, volunteer management and impact reports. 20 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/nonprofit-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/nonprofit-skills/",
+      "repository": "https://github.com/asimcreative/nonprofit-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "nonprofit",
+        "nonprofits",
+        "charity"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 20
       }
     },
     {
@@ -782,6 +1092,37 @@
       }
     },
     {
+      "name": "personal-branding-skills",
+      "displayName": "Personal Branding Skills",
+      "description": "People building a personal brand online, with a clear niche, a LinkedIn profile and bio that match, a content plan they can keep and a portfolio that proves their work. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/personal-branding-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/personal-branding-skills/",
+      "repository": "https://github.com/asimcreative/personal-branding-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "personal-branding",
+        "personal-brand",
+        "linkedin"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
       "name": "personal-finance-skills",
       "displayName": "Personal Finance Skills",
       "description": "Personal finance at home: a monthly budget, a debt payoff plan, an emergency fund, savings goals and net worth. 15 skills.",
@@ -844,6 +1185,37 @@
       }
     },
     {
+      "name": "product-listing-skills",
+      "displayName": "Product Listing Skills",
+      "description": "Product listing optimization: titles, keywords, bullets, images and audits that help marketplace listings get found and sell. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/product-listing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/product-listing-skills/",
+      "repository": "https://github.com/asimcreative/product-listing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "ecommerce",
+        "product-listing",
+        "listing-optimization"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
       "name": "product-management-skills",
       "displayName": "Product Management Skills",
       "description": "Product managers who write PRDs and user stories, run user interviews, prioritize with RICE and build roadmaps. 16 skills.",
@@ -875,6 +1247,68 @@
       }
     },
     {
+      "name": "productivity-skills",
+      "displayName": "Productivity Skills",
+      "description": "Planning your week, managing a to-do list, time blocking for focus and getting email under control. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/productivity-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/productivity-skills/",
+      "repository": "https://github.com/asimcreative/productivity-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "productivity",
+        "time-management",
+        "task-management"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
+      "name": "professional-networking-skills",
+      "displayName": "Professional Networking Skills",
+      "description": "Professional networking: cold messages, coffee chats, job referrals, warm introductions and keeping in touch. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/professional-networking-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/professional-networking-skills/",
+      "repository": "https://github.com/asimcreative/professional-networking-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "networking",
+        "professional-networking",
+        "career"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
       "name": "project-management-skills",
       "displayName": "Project Management Skills",
       "description": "Project managers who need a charter, a WBS, a critical path schedule, a risk register, earned value and honest status reports. 20 skills.",
@@ -903,6 +1337,130 @@
       "metadata": {
         "group": "collection",
         "skills": 20
+      }
+    },
+    {
+      "name": "public-speaking-skills",
+      "displayName": "Public Speaking Skills",
+      "description": "Public speaking and presentations, from outline and slides to nerves, Q and A and speeches. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/public-speaking-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/public-speaking-skills/",
+      "repository": "https://github.com/asimcreative/public-speaking-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "public-speaking",
+        "presentation-skills",
+        "presentations"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
+      }
+    },
+    {
+      "name": "real-estate-skills",
+      "displayName": "Real Estate Skills",
+      "description": "Home buyers, sellers, landlords and real estate agents: listings, comps, budgets, rental numbers and deadlines. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/real-estate-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/real-estate-skills/",
+      "repository": "https://github.com/asimcreative/real-estate-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "real-estate",
+        "realtor",
+        "real-estate-agent"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
+      "name": "restaurant-business-skills",
+      "displayName": "Restaurant Business Skills",
+      "description": "Restaurant management: recipe costing, food cost, menu pricing, staff rotas, delivery app margins, reviews and kitchen checklists. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/restaurant-business-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/restaurant-business-skills/",
+      "repository": "https://github.com/asimcreative/restaurant-business-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "restaurant",
+        "restaurant-management",
+        "food-cost"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "retail-store-skills",
+      "displayName": "Retail Store Skills",
+      "description": "Retail shop owners and store managers: stocktakes, reorder points, markup and margin, markdowns, shrinkage, staff rotas and till cash-ups. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/retail-store-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/retail-store-skills/",
+      "repository": "https://github.com/asimcreative/retail-store-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "retail",
+        "retail-management",
+        "store-management"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
       }
     },
     {
@@ -1151,6 +1709,68 @@
       "metadata": {
         "group": "collection",
         "skills": 18
+      }
+    },
+    {
+      "name": "tech-interview-skills",
+      "displayName": "Tech Interview Skills",
+      "description": "Coding interview prep: LeetCode-style problem patterns, big O, system design, mock interviews and explaining your thinking out loud. 20 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/tech-interview-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/tech-interview-skills/",
+      "repository": "https://github.com/asimcreative/tech-interview-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "coding-interview",
+        "technical-interview",
+        "interview-preparation"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 20
+      }
+    },
+    {
+      "name": "technical-writing-skills",
+      "displayName": "Technical Writing Skills",
+      "description": "Technical writing and software documentation: READMEs, how-to guides, tutorials, API docs, release notes and changelogs that people can follow. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/technical-writing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/technical-writing-skills/",
+      "repository": "https://github.com/asimcreative/technical-writing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "technical-writing",
+        "documentation",
+        "technical-documentation"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
       }
     },
     {
