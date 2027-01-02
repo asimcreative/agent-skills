@@ -1,11 +1,42 @@
 {
   "name": "asimcreative",
-  "description": "Free agent skill collections by Muhammad Asim Saleem in one place: 75 plugins with 1475 skills. Add it once, then install any collection by name.",
+  "description": "Free agent skill collections by Muhammad Asim Saleem in one place: 85 plugins with 1653 skills. Add it once, then install any collection by name.",
   "owner": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
   },
   "plugins": [
+    {
+      "name": "academic-writing-skills",
+      "displayName": "Academic Writing Skills",
+      "description": "Academic writing: research papers, theses, literature reviews, citations and responses to reviewers. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/academic-writing-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/academic-writing-skills/",
+      "repository": "https://github.com/asimcreative/academic-writing-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "academic-writing",
+        "research-paper",
+        "scientific-writing"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
+      }
+    },
     {
       "name": "answer-engine-skills",
       "displayName": "Answer Engine Skills",
@@ -503,6 +534,37 @@
       }
     },
     {
+      "name": "editing-proofreading-skills",
+      "displayName": "Editing and Proofreading Skills",
+      "description": "Editing and proofreading: copyediting, line editing, developmental edits, style sheets and a final proofread. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/editing-proofreading-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/editing-proofreading-skills/",
+      "repository": "https://github.com/asimcreative/editing-proofreading-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "editing",
+        "proofreading",
+        "copyediting"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
       "name": "email-marketing-skills",
       "displayName": "Email Marketing Skills",
       "description": "Email marketing: growing a list people asked to join, reaching the inbox, writing welcome, launch and cart emails, and reading campaign results. 17 skills.",
@@ -562,6 +624,37 @@
       "metadata": {
         "group": "collection",
         "skills": 17
+      }
+    },
+    {
+      "name": "fact-checking-skills",
+      "displayName": "Fact Checking Skills",
+      "description": "Fact checking claims, statistics, quotes, photos, videos and sources before you share or publish. 19 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/fact-checking-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/fact-checking-skills/",
+      "repository": "https://github.com/asimcreative/fact-checking-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "fact-checking",
+        "fact-check",
+        "fake-news"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 19
       }
     },
     {
@@ -968,6 +1061,37 @@
       }
     },
     {
+      "name": "newsletter-skills",
+      "displayName": "Newsletter Skills",
+      "description": "Starting and growing an email newsletter: niche, format, schedule, SPF and DKIM, signups, subject lines and honest stats. 20 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/newsletter-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/newsletter-skills/",
+      "repository": "https://github.com/asimcreative/newsletter-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "newsletter",
+        "email-newsletter",
+        "email-marketing"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 20
+      }
+    },
+    {
       "name": "nonprofit-skills",
       "displayName": "Nonprofit Skills",
       "description": "Nonprofits and charities: grant writing, fundraising appeals, donor thank-yous, volunteer management and impact reports. 20 skills.",
@@ -1151,6 +1275,37 @@
       "metadata": {
         "group": "collection",
         "skills": 15
+      }
+    },
+    {
+      "name": "podcast-skills",
+      "displayName": "Podcast Skills",
+      "description": "Podcasters who want to plan, record, edit and grow a show, from guest research to show notes and promotion. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/podcast-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/podcast-skills/",
+      "repository": "https://github.com/asimcreative/podcast-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "podcast",
+        "podcasting",
+        "podcast-production"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
       }
     },
     {
@@ -1402,6 +1557,37 @@
       }
     },
     {
+      "name": "research-skills",
+      "displayName": "Research Skills",
+      "description": "Research and fact-checking: narrowing a topic to a question, searching and judging sources, verifying claims, statistics, quotes and photos, and writing findings you can defend. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/research-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/research-skills/",
+      "repository": "https://github.com/asimcreative/research-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "research",
+        "fact-checking",
+        "misinformation"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
       "name": "restaurant-business-skills",
       "displayName": "Restaurant Business Skills",
       "description": "Restaurant management: recipe costing, food cost, menu pricing, staff rotas, delivery app margins, reviews and kitchen checklists. 18 skills.",
@@ -1495,6 +1681,37 @@
       }
     },
     {
+      "name": "scriptwriting-skills",
+      "displayName": "Scriptwriting Skills",
+      "description": "Scriptwriting: video, YouTube, explainer, podcast, radio ad and screenplay scripts with a clear brief, a strong hook, natural dialogue and a tested running time. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/scriptwriting-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/scriptwriting-skills/",
+      "repository": "https://github.com/asimcreative/scriptwriting-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "scriptwriting",
+        "screenwriting",
+        "video-script"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
+      }
+    },
+    {
       "name": "seo-skills",
       "displayName": "SEO Skills",
       "description": "Keyword research, on-page SEO audits, content briefs, internal linking, indexing fixes and Google Search Console. 16 skills.",
@@ -1580,6 +1797,68 @@
         "social-media",
         "social-media-marketing",
         "content-calendar"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 16
+      }
+    },
+    {
+      "name": "spreadsheet-skills",
+      "displayName": "Spreadsheet Skills",
+      "description": "People who want Excel and Google Sheets formulas that work, tidy tables and spreadsheets they can trust. 18 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/spreadsheet-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/spreadsheet-skills/",
+      "repository": "https://github.com/asimcreative/spreadsheet-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "spreadsheet",
+        "excel",
+        "google-sheets"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 18
+      }
+    },
+    {
+      "name": "sql-analytics-skills",
+      "displayName": "SQL Analytics Skills",
+      "description": "Writing correct SQL analytics queries: joins, window functions, cohort retention, funnels, A/B tests and MRR. 16 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/sql-analytics-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/sql-analytics-skills/",
+      "repository": "https://github.com/asimcreative/sql-analytics-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "sql",
+        "sql-analytics",
+        "data-analytics"
       ],
       "category": "productivity",
       "metadata": {
@@ -1802,6 +2081,37 @@
       "metadata": {
         "group": "collection",
         "skills": 18
+      }
+    },
+    {
+      "name": "translation-skills",
+      "displayName": "Translation Skills",
+      "description": "Translators, localization teams and app developers who need accurate meaning, the right tone, consistent terms and correct local formats in every language. 17 skills.",
+      "source": {
+        "source": "github",
+        "repo": "asimcreative/translation-skills"
+      },
+      "author": {
+        "name": "Muhammad Asim Saleem",
+        "url": "https://www.asimsaleem.dev"
+      },
+      "homepage": "https://asimcreative.github.io/translation-skills/",
+      "repository": "https://github.com/asimcreative/translation-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "skills",
+        "translation",
+        "localization",
+        "machine-translation"
+      ],
+      "category": "productivity",
+      "metadata": {
+        "group": "collection",
+        "skills": 17
       }
     },
     {
